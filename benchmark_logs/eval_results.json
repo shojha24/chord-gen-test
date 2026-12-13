@@ -1,0 +1,317 @@
+[
+  {
+    "name": "ChordFormer (23.2s, 5-11 best)",
+    "rev": "origin/chordformer",
+    "ckpt": "chordformer_models/5-11_epoch_62_best.pt",
+    "trainable_params": 6446448,
+    "ckpt_mb": 44.19,
+    "infer_crf_seconds": 68.27,
+    "mir_eval_seconds": 10.33,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8388787820334821,
+      "thirds": 0.807037763262457,
+      "majmin": 0.7907532448382556,
+      "triads": 0.7604946617516757,
+      "sevenths": 0.6587877217362373,
+      "tetrads": 0.6281011479932787,
+      "mirex": 0.8108569939902406
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7670920394356128,
+        "acc_class": 0.4909930032211668
+      },
+      "Bass": {
+        "acc_frame": 0.858147973801615,
+        "acc_class": 0.8464322380765797
+      },
+      "7th": {
+        "acc_frame": 0.7915561352250063,
+        "acc_class": 0.7119057379376611
+      },
+      "9th": {
+        "acc_frame": 0.8950056010462365,
+        "acc_class": 0.42077672917890446
+      },
+      "11th": {
+        "acc_frame": 0.9815753893744702,
+        "acc_class": 0.4960540004582847
+      },
+      "13th": {
+        "acc_frame": 0.9622336406092664,
+        "acc_class": 0.45686083558307405
+      }
+    }
+  },
+  {
+    "name": "ChordFormer (10s, 3-2 best)",
+    "rev": "a196929",
+    "ckpt": "chordformer_models/3-2_epoch_30_best.pt",
+    "trainable_params": 6446448,
+    "ckpt_mb": 44.19,
+    "infer_crf_seconds": 74.74,
+    "mir_eval_seconds": 11.67,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8071116475216457,
+      "thirds": 0.7705716783495213,
+      "majmin": 0.75715854112129,
+      "triads": 0.726457024136703,
+      "sevenths": 0.6265718972115968,
+      "tetrads": 0.5961504088852294,
+      "mirex": 0.7790779303592674
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7332101339119016,
+        "acc_class": 0.43313802478538016
+      },
+      "Bass": {
+        "acc_frame": 0.8255999667299623,
+        "acc_class": 0.8092697284034537
+      },
+      "7th": {
+        "acc_frame": 0.7870160138601561,
+        "acc_class": 0.6959438808155292
+      },
+      "9th": {
+        "acc_frame": 0.9054653115615151,
+        "acc_class": 0.3863887361353436
+      },
+      "11th": {
+        "acc_frame": 0.9821496514609617,
+        "acc_class": 0.47535233099891466
+      },
+      "13th": {
+        "acc_frame": 0.9680943878047615,
+        "acc_class": 0.42291568583276007
+      }
+    }
+  },
+  {
+    "name": "BiMamba Conformer (3-2 best)",
+    "rev": "origin/mambaformer",
+    "ckpt": "chordformer_models/3-2_epoch_31_best.pt",
+    "trainable_params": 9160048,
+    "ckpt_mb": 35.03,
+    "infer_crf_seconds": 63.26,
+    "mir_eval_seconds": 10.35,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8372263406674897,
+      "thirds": 0.801214179406908,
+      "majmin": 0.7857846711964972,
+      "triads": 0.755697051531394,
+      "sevenths": 0.6548935742056959,
+      "tetrads": 0.6251121536509414,
+      "mirex": 0.7983007850814394
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.76118129869946,
+        "acc_class": 0.4675592789027228
+      },
+      "Bass": {
+        "acc_frame": 0.8578435883505316,
+        "acc_class": 0.8447981654152575
+      },
+      "7th": {
+        "acc_frame": 0.7984291410136389,
+        "acc_class": 0.6797450191022253
+      },
+      "9th": {
+        "acc_frame": 0.9027621210002955,
+        "acc_class": 0.36856556664934925
+      },
+      "11th": {
+        "acc_frame": 0.9829088454058148,
+        "acc_class": 0.532040286596663
+      },
+      "13th": {
+        "acc_frame": 0.9683178102652223,
+        "acc_class": 0.41414995582478586
+      }
+    }
+  },
+  {
+    "name": "Minimal Mambaformer (3-19 best)",
+    "rev": "cbd2f8a",
+    "ckpt": "chordformer_models/3-19_epoch_33_best.pt",
+    "trainable_params": 6229360,
+    "ckpt_mb": 23.81,
+    "infer_crf_seconds": 56.34,
+    "mir_eval_seconds": 11.02,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8348585050073188,
+      "thirds": 0.8014442381780791,
+      "majmin": 0.7728913336600678,
+      "triads": 0.7441202287138143,
+      "sevenths": 0.6345751890832927,
+      "tetrads": 0.6063977574578912,
+      "mirex": 0.7883859424440484
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7495832396876155,
+        "acc_class": 0.47327901513001003
+      },
+      "Bass": {
+        "acc_frame": 0.8542657320381615,
+        "acc_class": 0.8418576972260492
+      },
+      "7th": {
+        "acc_frame": 0.7876261120244641,
+        "acc_class": 0.694624762083644
+      },
+      "9th": {
+        "acc_frame": 0.8992603610506961,
+        "acc_class": 0.3549139855066679
+      },
+      "11th": {
+        "acc_frame": 0.9798318093414479,
+        "acc_class": 0.46650259589218207
+      },
+      "13th": {
+        "acc_frame": 0.9689947139573117,
+        "acc_class": 0.4139653172526107
+      }
+    }
+  },
+  {
+    "name": "Minimal Mamba + PitchAware (3-20 best)",
+    "rev": "e3c7117",
+    "ckpt": "chordformer_models/3-20_epoch_20_best.pt",
+    "trainable_params": 6423044,
+    "ckpt_mb": 24.55,
+    "infer_crf_seconds": 64.5,
+    "mir_eval_seconds": 9.65,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8356561895542667,
+      "thirds": 0.8012517851675753,
+      "majmin": 0.7827022934459479,
+      "triads": 0.7525801976027803,
+      "sevenths": 0.6463971660287899,
+      "tetrads": 0.6163097511294942,
+      "mirex": 0.796644736459923
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7577835076175998,
+        "acc_class": 0.4745217671445103
+      },
+      "Bass": {
+        "acc_frame": 0.8590761724591336,
+        "acc_class": 0.8451962174353794
+      },
+      "7th": {
+        "acc_frame": 0.793460756397846,
+        "acc_class": 0.6988109159367515
+      },
+      "9th": {
+        "acc_frame": 0.9001146754490128,
+        "acc_class": 0.3906804348339163
+      },
+      "11th": {
+        "acc_frame": 0.9795734356445981,
+        "acc_class": 0.4805061534541865
+      },
+      "13th": {
+        "acc_frame": 0.9619708427052788,
+        "acc_class": 0.44385320462078043
+      }
+    }
+  },
+  {
+    "name": "Mambaformer Transient+DS (5-9 best)",
+    "rev": "2acf604",
+    "ckpt": "chordformer_models/5-9_epoch_27_best.pt",
+    "trainable_params": 7220228,
+    "ckpt_mb": 27.6,
+    "infer_crf_seconds": 60.19,
+    "mir_eval_seconds": 10.51,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8337613016371368,
+      "thirds": 0.798736623409721,
+      "majmin": 0.7950440923692518,
+      "triads": 0.7619135049807748,
+      "sevenths": 0.653369137658713,
+      "tetrads": 0.6204255910298357,
+      "mirex": 0.8062945934436379
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7667097879389034,
+        "acc_class": 0.4390307964009093
+      },
+      "Bass": {
+        "acc_frame": 0.8528552948026185,
+        "acc_class": 0.8427532130878259
+      },
+      "7th": {
+        "acc_frame": 0.7889874405607771,
+        "acc_class": 0.6590275486541822
+      },
+      "9th": {
+        "acc_frame": 0.9053436458652245,
+        "acc_class": 0.40468106490496797
+      },
+      "11th": {
+        "acc_frame": 0.9871817446595396,
+        "acc_class": 0.42120831207638804
+      },
+      "13th": {
+        "acc_frame": 0.9598458960169748,
+        "acc_class": 0.42847831467968023
+      }
+    }
+  },
+  {
+    "name": "Hybrid Mamba+SWA expand=1 (5-13 best)",
+    "rev": "origin/minimal-mamba",
+    "ckpt": "chordformer_models/5-13_epoch_31_best.pt",
+    "trainable_params": 8207620,
+    "ckpt_mb": 31.4,
+    "infer_crf_seconds": 67.19,
+    "mir_eval_seconds": 9.99,
+    "n_valid_frames": 2260292,
+    "wcsr": {
+      "root": 0.8375877983906548,
+      "thirds": 0.8060069229993315,
+      "majmin": 0.7946693107752358,
+      "triads": 0.7641795838767764,
+      "sevenths": 0.6524450785189306,
+      "tetrads": 0.6217718772618814,
+      "mirex": 0.8087116379643575
+    },
+    "heads": {
+      "Root/Triad": {
+        "acc_frame": 0.7700053798358796,
+        "acc_class": 0.4661912371357128
+      },
+      "Bass": {
+        "acc_frame": 0.8596008834256813,
+        "acc_class": 0.846648000621492
+      },
+      "7th": {
+        "acc_frame": 0.7899731539110876,
+        "acc_class": 0.6966313097895562
+      },
+      "9th": {
+        "acc_frame": 0.9028209629552288,
+        "acc_class": 0.3661537590871366
+      },
+      "11th": {
+        "acc_frame": 0.9801724732910615,
+        "acc_class": 0.47598183714719583
+      },
+      "13th": {
+        "acc_frame": 0.9655088811534085,
+        "acc_class": 0.47729360216650535
+      }
+    }
+  }
+]

@@ -1,0 +1,328 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_mib": 6140,
+  "infer_bs1": {
+    "ChordFormer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 11.96,
+        "peak_mb": 80.2
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 8.31,
+        "peak_mb": 172.6
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 40.07,
+        "peak_mb": 572.5
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 138.03,
+        "peak_mb": 1822.8
+      },
+      "7752 (180.0s)": {
+        "status": "ERR: shape '[7752, 4, 64]' is invalid for input of size 1280000",
+        "ms": null,
+        "peak_mb": null
+      },
+      "10336 (240.0s)": {
+        "status": "ERR: shape '[10336, 4, 64]' is invalid for input of size 1280000",
+        "ms": null,
+        "peak_mb": null
+      }
+    },
+    "BiMamba Conformer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 24.64,
+        "peak_mb": 70.6
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 12.64,
+        "peak_mb": 112.0
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 12.71,
+        "peak_mb": 131.1
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 16.71,
+        "peak_mb": 158.5
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 24.38,
+        "peak_mb": 190.7
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 31.42,
+        "peak_mb": 218.4
+      }
+    },
+    "Minimal Mambaformer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 10.1,
+        "peak_mb": 53.8
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 8.13,
+        "peak_mb": 83.5
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 8.41,
+        "peak_mb": 102.3
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 12.9,
+        "peak_mb": 125.6
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 16.09,
+        "peak_mb": 155.6
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 23.82,
+        "peak_mb": 180.8
+      }
+    },
+    "Minimal Mamba + PitchAware": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 9.52,
+        "peak_mb": 54.9
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 13.96,
+        "peak_mb": 85.3
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 8.3,
+        "peak_mb": 104.2
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 13.12,
+        "peak_mb": 127.5
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 16.45,
+        "peak_mb": 157.5
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 24.95,
+        "peak_mb": 182.6
+      }
+    },
+    "Hybrid Mamba+SWA (expand=1)": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 28.72,
+        "peak_mb": 76.6
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 21.67,
+        "peak_mb": 154.6
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 21.76,
+        "peak_mb": 441.8
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 45.25,
+        "peak_mb": 1331.4
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 92.25,
+        "peak_mb": 2979.9
+      },
+      "10336 (240.0s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      }
+    }
+  },
+  "train_bs4": {
+    "ChordFormer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 32.68,
+        "peak_mb": 352.0
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 82.16,
+        "peak_mb": 1088.2
+      },
+      "2584 (60.0s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      },
+      "5000 (116.1s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      },
+      "7752 (180.0s)": {
+        "status": "ERR: shape '[7752, 4, 64]' is invalid for input of size 1280000",
+        "ms": null,
+        "peak_mb": null
+      },
+      "10336 (240.0s)": {
+        "status": "ERR: shape '[10336, 4, 64]' is invalid for input of size 1280000",
+        "ms": null,
+        "peak_mb": null
+      }
+    },
+    "BiMamba Conformer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 33.94,
+        "peak_mb": 279.7
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 47.47,
+        "peak_mb": 559.8
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 135.88,
+        "peak_mb": 1308.0
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 244.81,
+        "peak_mb": 2515.2
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 364.08,
+        "peak_mb": 3787.5
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 500.23,
+        "peak_mb": 5019.3
+      }
+    },
+    "Minimal Mambaformer": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 32.39,
+        "peak_mb": 185.6
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 31.82,
+        "peak_mb": 358.8
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 101.78,
+        "peak_mb": 826.3
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 180.68,
+        "peak_mb": 1577.4
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 267.86,
+        "peak_mb": 2369.8
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 363.37,
+        "peak_mb": 3141.9
+      }
+    },
+    "Minimal Mamba + PitchAware": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 36.53,
+        "peak_mb": 193.2
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 38.76,
+        "peak_mb": 376.4
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 114.31,
+        "peak_mb": 867.5
+      },
+      "5000 (116.1s)": {
+        "status": "ok",
+        "ms": 203.43,
+        "peak_mb": 1656.0
+      },
+      "7752 (180.0s)": {
+        "status": "ok",
+        "ms": 296.84,
+        "peak_mb": 2493.1
+      },
+      "10336 (240.0s)": {
+        "status": "ok",
+        "ms": 410.42,
+        "peak_mb": 3306.0
+      }
+    },
+    "Hybrid Mamba+SWA (expand=1)": {
+      "430 (10.0s)": {
+        "status": "ok",
+        "ms": 56.48,
+        "peak_mb": 298.9
+      },
+      "1000 (23.2s)": {
+        "status": "ok",
+        "ms": 66.91,
+        "peak_mb": 740.9
+      },
+      "2584 (60.0s)": {
+        "status": "ok",
+        "ms": 210.36,
+        "peak_mb": 2785.9
+      },
+      "5000 (116.1s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      },
+      "7752 (180.0s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      },
+      "10336 (240.0s)": {
+        "status": "OOM",
+        "ms": null,
+        "peak_mb": null
+      }
+    }
+  }
+}
